@@ -101,7 +101,7 @@ cd Tetromin
 1. Open the project in Android Studio.
 2. Let Gradle sync (it will download Compose and other dependencies).
 3. Select a device or emulator (API 24+ recommended).
-4. Click **Run** ▶️.
+4. Click **Run**.
 
 The app will launch with a fully playable classic Tetris experience.
 
@@ -116,7 +116,7 @@ Future product flavors will be added:
 - `privacy` (current — no ads, no network)
 - `ads` (optional AdMob integration in a separate flavor)
 
-## 🔒 Privacy & Security
+## Privacy & Security
 
 **This app is designed from the ground up to respect your privacy:**
 
